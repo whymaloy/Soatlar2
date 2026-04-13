@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aethelgard Timepieces | High-End Horology</title>
+    <meta name="description" content="Discover the world's most luxurious and expensive timepieces from top brands like Patek Philippe, Rolex, Audemars Piguet, and Richard Mille.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor-glow"></div>
+    
+    <header class="navbar">
+        <div class="logo">Aethelgard</div>
+        <nav class="nav-links">
+            <a href="#collections" data-i18n="nav_collections">Collections</a>
+            <a href="#about" data-i18n="nav_about">About</a>
+            <a href="#contact" data-i18n="nav_contact">Contact</a>
+        </nav>
+        <div class="language-switcher">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <button class="lang-btn" data-lang="ru">RU</button>
+            <button class="lang-btn" data-lang="uz">UZ</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero glass-panel">
+            <div class="hero-content">
+                <h1 class="animate-fade-up" data-i18n="hero_title">Elegance In Every <br><i>Second</i></h1>
+                <p class="animate-fade-up delay-1" data-i18n="hero_subtitle">Curating the world's finest, rarest, and most exclusive timepieces for the true connoisseur. A legacy of horology tailored for the distinguished.</p>
+                <div class="hero-actions animate-fade-up delay-2">
+                    <button class="btn btn-primary" onclick="window.location.href='#collections'" data-i18n="hero_cta">Explore Collection</button>
+                </div>
+            </div>
+            <div class="hero-image-wrapper animate-fade-left">
+                <img src="https://images.pexels.com/photos/277390/pexels-photo-277390.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Luxury Watch" class="hero-img" crossorigin="anonymous">
+            </div>
+        </section>
+
+        <section id="collections" class="collections-section">
+            <div class="section-heading text-center">
+                <span class="eyebrow" data-i18n="exclusive_selection">Exclusive Selection</span>
+                <h2 data-i18n="featured_timepieces">Featured Timepieces</h2>
+            </div>
+            
+            <div class="product-grid" id="productGrid">
+                <!-- Products dynamically inserted via JS -->
+            </div>
+        </section>
+        
+        <section id="about" class="about-section glass-panel fade-on-scroll">
+            <div class="about-content">
+                <h2 data-i18n="about_title">The Aethelgard Legacy</h2>
+                <p data-i18n="about_text">Founded on the principles of immaculate craftsmanship and timeless luxury, Aethelgard Timepieces bridges the gap between historical significance and modern opulence. Each watch in our vault is an archetype of Old Money aesthetics—unapologetically rich, deeply historical, and flawlessly crafted.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer fade-on-scroll">
+        <div class="footer-content">
+            <div class="brand">
+                <h3>Aethelgard</h3>
+                <p data-i18n="footer_tagline">Time is the ultimate luxury.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_explore">Explore</h4>
+                <a href="#" data-i18n="footer_brands">Brands</a>
+                <a href="#" data-i18n="footer_services">Services</a>
+                <a href="#" data-i18n="footer_journal">Journal</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Aethelgard Timepieces. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
